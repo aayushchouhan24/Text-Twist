@@ -4,7 +4,7 @@
 
 ![Text Twist](preview.webp)
 
-**Live:** https://aayushchouhan-ui.vercel.app/components/text-twist/
+**Live:** https://aayushchouhan-projects.vercel.app/p/text-twist/
 
 Twisting 3D typography.
 
@@ -20,9 +20,9 @@ npm run dev
 npm run build   # production build
 ```
 
-## Part of UI Components
+## Part of Project Collection
 
-Shown with the rest of my effects at [aayushchouhan-ui.vercel.app](https://aayushchouhan-ui.vercel.app). The workflow in `.github/workflows/sync-ui-components.yml` rebuilds it there on every push to `main`.
+Shown with the rest of my effects at [Project Collection](https://aayushchouhan-projects.vercel.app). The workflow in `.github/workflows/sync-ui-components.yml` rebuilds it there on every push to `main`.
 
 ---
 
